@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Traffic Scotland</string>
+    <string name="acknowledgement">Contains Traffic Scotland data</string>
+    <string name="search_road_hint">Search by road (e.g. M8, A74)</string>
+    <string name="detail_empty">Select a situation to see details</string>
+    <string name="nav_list">List</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_refresh">Refresh</string>
+    <string name="action_refresh">Refresh data</string>
+    <string name="action_clear_filters">Clear filters</string>
+    <string name="action_legend">Icon legend</string>
+    <string name="legend_title">Situation icons</string>
+    <string name="icon_attribution">Icon source: original vector artwork created for this coursework (no third-party pack; suitable for academic use).</string>
+    <string name="legend_incident">Incident / unplanned event</string>
+    <string name="legend_closed">Road closed</string>
+    <string name="legend_queuing">Queuing / abnormal traffic</string>
+    <string name="legend_lanes">Lane / carriageway management</string>
+    <string name="legend_roadworks">Roadworks</string>
+    <string name="legend_short">Short / moderate delays (amber row)</string>
+    <string name="legend_long">Long delays (red/orange row)</string>
+    <string name="legend_delays_note">Roadworks delay colour-coding: amber = short delays, red/orange = long delays (from delaysType in the XML).</string>
+    <string name="map_shows_filtered">Map plots the current filtered list (including road search results).</string>
+
+    <string-array name="category_filters">
+        <item>All situations</item>
+        <item>Incidents only</item>
+        <item>Roadworks only</item>
+    </string-array>
+
+    <string-array name="distance_filters">
+        <item>Any distance</item>
+        <item>Within 25 km</item>
+        <item>Within 50 km</item>
+        <item>Within 100 km</item>
+    </string-array>
+</resources>
