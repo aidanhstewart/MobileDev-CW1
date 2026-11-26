@@ -1,0 +1,2752 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				  xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<soapenv:Body>
+<d2LogicalModel modelBaseVersion="2"
+                xmlns="http://datex2.eu/schema/2/2_0"
+				xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xsi:schemaLocation="http://datex2.eu/schema/2/2_0 http://datex2.eu/schema/2/2_3/DATEXIISchema_2_2_3.xsd">
+ <exchange>
+  <supplierIdentification>
+   <country>gb</country>
+   <nationalIdentifier>TrafficScotland</nationalIdentifier>
+  </supplierIdentification>
+ </exchange>
+ <payloadPublication xsi:type="SituationPublication" lang="eng">
+  <publicationTime>2026-11-25T00:00:19+00:00</publicationTime>
+  <publicationCreator>
+   <country>gb</country>
+   <nationalIdentifier>TrafficScotland</nationalIdentifier>
+  </publicationCreator>
+ 
+  <situation id="D_159301_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_159301" version="1">
+    <situationRecordCreationReference>D_159301</situationRecordCreationReference>
+    <situationRecordCreationTime>2023-04-05T07:30:06+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-06-25T17:43:07+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-06-25T17:43:07+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2023-07-22T00:00:00+01:00</overallStartTime>
+      <overallEndTime>2027-12-31T23:59:00+00:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <delays>
+      <delaysType>longDelays</delaysType>
+     </delays>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M8 WB Woodside - A804 Phoenix Rd - Closure</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.87038</latitude>
+         <longitude>-4.268265</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (Jct 18 Off Slip to Entry A82)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869923</latitude>
+         <longitude>-4.261365</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (A81 Underpass to Jct 18 Off Slip)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_159302_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_159302" version="1">
+    <situationRecordCreationReference>D_159302</situationRecordCreationReference>
+    <situationRecordCreationTime>2023-04-05T07:30:06+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-06-25T17:43:07+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-06-25T17:43:07+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2023-07-22T00:00:00+01:00</overallStartTime>
+      <overallEndTime>2027-12-31T23:59:00+00:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <delays>
+      <delaysType>longDelays</delaysType>
+     </delays>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M8 Woodside - A804 Phoenix Rd EB - Closure</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>eastBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869946</latitude>
+         <longitude>-4.264995</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (Eb On Slip to Entry From A82)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.870399</latitude>
+         <longitude>-4.268234</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (Jct 18 Off Slip to Entry A82)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_159303_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_159303" version="1">
+    <situationRecordCreationReference>D_159303</situationRecordCreationReference>
+    <situationRecordCreationTime>2023-04-05T07:30:06+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-06-25T17:43:07+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-06-25T17:43:07+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2023-07-22T00:00:00+01:00</overallStartTime>
+      <overallEndTime>2027-12-31T23:59:00+00:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <delays>
+      <delaysType>longDelays</delaysType>
+     </delays>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M8 Woodside - A804 M8 WB Spur - Closure</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869325</latitude>
+         <longitude>-4.266477</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (Wb Off Slip to Wb Entry Slip)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869693</latitude>
+         <longitude>-4.264069</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (Wb Off Slip to Wb Entry Slip)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_163444_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_163444" version="1">
+    <situationRecordCreationReference>D_163444</situationRecordCreationReference>
+    <situationRecordCreationTime>2023-05-30T09:25:27+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-02-04T12:47:49+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-02-04T12:47:49+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2021-03-12T18:00:00+00:00</overallStartTime>
+      <overallEndTime>2027-06-30T11:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <delays>
+      <delaysType>longDelays</delaysType>
+     </delays>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M8 WB JCT 15 On Slip Stirling Rd - Slip Closure</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869276</latitude>
+         <longitude>-4.242195</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8MONKLANDS</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8MONKLANDS (J16 West Face Of Footbridge to 115m East Of Kyle Street Footbridge)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.866662</latitude>
+         <longitude>-4.236722</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (A803 Exit to Entry Wb M8)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_163445_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_163445" version="1">
+    <situationRecordCreationReference>D_163445</situationRecordCreationReference>
+    <situationRecordCreationTime>2023-05-30T09:25:27+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-02-04T12:47:49+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-02-04T12:47:49+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2021-03-12T18:00:00+00:00</overallStartTime>
+      <overallEndTime>2027-06-30T11:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <delays>
+      <delaysType>longDelays</delaysType>
+     </delays>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M8 WB JCT 15 - JCT 19 - Lane Closures</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869558</latitude>
+         <longitude>-4.2651</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (Wb Off Slip to Wb Entry Slip)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869297</latitude>
+         <longitude>-4.242548</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8MONKLANDS</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8MONKLANDS (J16 West Face Of Footbridge to 115m East Of Kyle Street Footbridge)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_163446_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_163446" version="1">
+    <situationRecordCreationReference>D_163446</situationRecordCreationReference>
+    <situationRecordCreationTime>2023-05-30T09:25:27+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-02-04T12:47:49+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-02-04T12:47:49+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2021-03-12T18:00:00+00:00</overallStartTime>
+      <overallEndTime>2027-06-30T11:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <delays>
+      <delaysType>longDelays</delaysType>
+     </delays>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M8 WB JCT 17 Off Slip Closure</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.868737</latitude>
+         <longitude>-4.265756</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (Slip Off M8 Wb to A82 West Graham St)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869064</latitude>
+         <longitude>-4.265567</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (Slip Off M8 Wb to A82 West Graham St)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_163449_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_163449" version="1">
+    <situationRecordCreationReference>D_163449</situationRecordCreationReference>
+    <situationRecordCreationTime>2023-05-30T09:25:28+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-02-04T12:47:49+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-02-04T12:47:49+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2021-03-12T18:00:00+00:00</overallStartTime>
+      <overallEndTime>2027-06-30T11:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <delays>
+      <delaysType>longDelays</delaysType>
+     </delays>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M8 EB JCT 17 On Slip - Slip Closure</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>eastBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869578</latitude>
+         <longitude>-4.266892</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (A82 Exit to Entry M8 Eb)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869867</latitude>
+         <longitude>-4.267804</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (A82 Exit to Entry M8 Eb)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_163450_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_163450" version="1">
+    <situationRecordCreationReference>D_163450</situationRecordCreationReference>
+    <situationRecordCreationTime>2023-05-30T09:25:28+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-02-04T12:47:49+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-02-04T12:47:49+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2021-03-12T18:00:00+00:00</overallStartTime>
+      <overallEndTime>2027-06-30T11:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <delays>
+      <delaysType>longDelays</delaysType>
+     </delays>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M8 EB JCT 17 to JCT 16 - Lane Closure</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>eastBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869942</latitude>
+         <longitude>-4.247092</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (Craighall Rd to Entry M8 Eb)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.869848</latitude>
+         <longitude>-4.264478</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 (A82 Exit to Entry M8 Eb)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_172360_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_172360" version="1">
+    <situationRecordCreationReference>D_172360</situationRecordCreationReference>
+    <situationRecordCreationTime>2023-10-08T16:51:10+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-05-04T16:26:11+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-05-04T16:26:11+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2023-10-08T18:00:00+01:00</overallStartTime>
+      <overallEndTime>2026-12-31T19:00:00+00:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <delays>
+      <delaysType>delays</delaysType>
+     </delays>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A9 Pitlochry South Offslip NB - Emergency Lane Closure</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>northBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.690886</latitude>
+         <longitude>-3.711865</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A9</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A9 (Start Of 2 Lane Slip to End Of 2 Way Slip)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.688712</latitude>
+         <longitude>-3.707896</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A9</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A9 (A827 Jct to A924 Off Slip)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_181378_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_181378" version="1">
+    <situationRecordCreationReference>D_181378</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-03-20T11:20:14+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-09-24T11:59:19+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-09-24T11:59:19+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-01-03T14:28:00+00:00</overallStartTime>
+      <overallEndTime>2027-04-30T19:00:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <delays>
+      <delaysType>delays</delaysType>
+     </delays>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A835 Tarvie East of Garve EB - Emergency TTL</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>eastBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>57.592997</latitude>
+         <longitude>-4.641224</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A835</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A835 (Rogie Falls to 1 Mile West Of Tarvie)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>57.593747</latitude>
+         <longitude>-4.658182</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A835</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A835 (1 Mile West Of Tarvie to Garve Level Xing)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_181379_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_181379" version="1">
+    <situationRecordCreationReference>D_181379</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-03-20T11:20:14+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-09-24T11:59:19+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-09-24T11:59:19+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-01-03T14:28:00+00:00</overallStartTime>
+      <overallEndTime>2027-04-30T19:00:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <delays>
+      <delaysType>delays</delaysType>
+     </delays>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A835 Tarvie East of Garve WB - Emergency TTL</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>57.593103</latitude>
+         <longitude>-4.656327</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A835</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A835 (1 Mile West Of Tarvie to Garve Level Xing)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>57.592932</latitude>
+         <longitude>-4.640031</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A835</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A835 (Rogie Falls to 1 Mile West Of Tarvie)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182345_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182345" version="1">
+    <situationRecordCreationReference>D_182345</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-01T14:32:07+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-10-08T11:26:20+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-10-08T11:26:20+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-02T09:00:00+01:00</overallStartTime>
+      <overallEndTime>2027-07-01T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A83 Tarbet to Arrochar - Signage Only</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>southBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.206311</latitude>
+         <longitude>-4.744107</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A83</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A83 (A814 Jct to R. Loin O/Bridge)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.203537</latitude>
+         <longitude>-4.714206</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A83</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A83 (Tarbet to A814 Jct)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182587_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182587" version="1">
+    <situationRecordCreationReference>D_182587</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-03T15:53:11+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2024-04-03T16:04:19+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2024-04-03T16:04:19+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-08T00:01:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A702 - NB - Abbington Hillend - Temp Lights</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>northBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.894607</latitude>
+         <longitude>-3.202004</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A702</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A702 (40mph Signs to Sth Rbt A720)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.503217</latitude>
+         <longitude>-3.696428</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A702</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A702 (Abington Int Nb Rbt to Abington Int Sb Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182588_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182588" version="1">
+    <situationRecordCreationReference>D_182588</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-03T15:53:11+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2024-04-03T16:04:19+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2024-04-03T16:04:19+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-08T00:01:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A702 - SB - Abbington Hillend - Temp Lights</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>southBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.505447</latitude>
+         <longitude>-3.69312</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A702</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A702 (N End Dual to Abington Int Sb Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.894426</latitude>
+         <longitude>-3.202046</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A702</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A702 (40mph Signs to Sth Rbt A720)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182690_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182690" version="1">
+    <situationRecordCreationReference>D_182690</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-04T13:56:26+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-07-29T09:57:51+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-07-29T09:57:51+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-15T09:05:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M9 - WB -  whole route - Hard shoulder short stops</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.168835</latitude>
+         <longitude>-3.97096</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M9</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M9 (C34 O&apos;Bridge Knockhill to Keir Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.943344</latitude>
+         <longitude>-3.404987</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M9</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M9 (End On Slip From Newbridge Rbt to Almond Bridge)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182691_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182691" version="1">
+    <situationRecordCreationReference>D_182691</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-04T13:56:26+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-07-29T09:57:51+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-07-29T09:57:51+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-15T09:05:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M9 - EB - Whole route - Hard shoulder short stops</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>eastBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.936203</latitude>
+         <longitude>-3.400758</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M9</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M9 (End Of 4 Lane Eb to 2 Lane Dual)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.164776</latitude>
+         <longitude>-3.967354</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M9</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M9 (Keir Rbt to C34 O&apos;Bridge Knockhill)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182715_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182715" version="1">
+    <situationRecordCreationReference>D_182715</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-04T15:09:44+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-07-29T10:42:56+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-07-29T10:42:56+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-05-01T00:01:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M876 - EB - Whole route - Short stop hard shoulder</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>eastBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.053749</latitude>
+         <longitude>-3.755869</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M876</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M876 (Kinnaird House to Bowtrees Int)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.000273</latitude>
+         <longitude>-3.922051</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M80</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M80 (Slip Off To M876 Bankhead to Dunipace O&apos;Bridge)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182716_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182716" version="1">
+    <situationRecordCreationReference>D_182716</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-04T15:09:44+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-07-29T10:42:56+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-07-29T10:42:56+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-05-01T00:01:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M876 - WB - Whole route - Short stop hard shoulder</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.001611</latitude>
+         <longitude>-3.917515</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M876</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M876 (River Carron O&apos;Br to M876 Jct Bankhead)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.053718</latitude>
+         <longitude>-3.755514</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M876</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M876 (Bowtrees Int to Kinnaird House)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182962_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182962" version="1">
+    <situationRecordCreationReference>D_182962</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T12:28:23+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-07-16T08:58:46+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-07-16T08:58:46+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-01T00:01:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M90/A90 - NB - Full Route - Hard shoulder short stops</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>northBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.084072</latitude>
+         <longitude>-3.400753</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90 (Dalbeath O&apos;Br to M90 S/B Off Slip To A92)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.954854</latitude>
+         <longitude>-3.418361</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90 (Slip Off to Rhs Crash Barrier)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182963_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182963" version="1">
+    <situationRecordCreationReference>D_182963</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T12:28:23+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-07-16T08:58:46+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-07-16T08:58:46+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-01T00:01:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M90/A90 - SB  Full Route - Hard shoulder short stops</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>southBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.95474</latitude>
+         <longitude>-3.416547</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90 (Slip On to Island Nosing)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.08345</latitude>
+         <longitude>-3.400072</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90 (S/B Off Slip To A92 to Mid Point Bridges)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182972_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182972" version="1">
+    <situationRecordCreationReference>D_182972</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T13:10:47+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-07-29T10:23:35+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-07-29T10:23:35+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-01T00:01:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A985 - WB - whole route - Verge works short stops</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.06242</latitude>
+         <longitude>-3.735623</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985 (Higgins Neuk Roundabout to Kincardine Bridge)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.036266</latitude>
+         <longitude>-3.409646</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985 (Queensferry Road Rbt to Admiralty Road Roundabout At North Point)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182973_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182973" version="1">
+    <situationRecordCreationReference>D_182973</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T13:10:47+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-07-29T10:23:35+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-07-29T10:23:35+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-01T00:01:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A985 - EB - whole route - verge works short stops</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>eastBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.036344</latitude>
+         <longitude>-3.409906</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985 (Queensferry Road Rbt to Admiralty Road Roundabout At North Point)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.062417</latitude>
+         <longitude>-3.736426</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876 (Higgins Neuk Rbt to Higgins Neuk Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182978_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182978" version="1">
+    <situationRecordCreationReference>D_182978</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T13:41:26+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-07-29T10:37:08+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-07-29T10:37:08+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-15T09:10:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M80 - SB - Jct 9 to Jct 7 - Short stops hard shoulder</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>southBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.994164</latitude>
+         <longitude>-3.940332</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M80</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M80 (M80 Dbfo B&apos;Dary to Start 3-Lane)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.079814</latitude>
+         <longitude>-3.931202</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M80</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M80 (Foot Green O&apos;Bridge to Northfield Underpass)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182979_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182979" version="1">
+    <situationRecordCreationReference>D_182979</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T13:41:26+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-07-29T10:37:08+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-07-29T10:37:08+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-15T09:10:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M80 - NB - Jct 7 to Jct 9 - Short stops hard shoulder</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>northBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.080186</latitude>
+         <longitude>-3.932699</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M80</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M80 (Northfield Underpass to Foot Green O&apos;Bridge)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.994715</latitude>
+         <longitude>-3.939574</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M80</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M80 (Mainline Split to End Of M80 Dbfo)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182985_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182985" version="1">
+    <situationRecordCreationReference>D_182985</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T14:10:23+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-04-15T22:44:50+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-04-15T22:44:50+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-15T09:15:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A977 - NB - Longannet rbt to Gartarry rbt - Verge works short stops</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>northBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.098961</latitude>
+         <longitude>-3.717348</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A977</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A977 (Gartarry Rbt to Gartarry Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.064232</latitude>
+         <longitude>-3.70035</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985 (Start Longannet Rd Rbt to End Longannet Rd Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182986_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182986" version="1">
+    <situationRecordCreationReference>D_182986</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T14:10:23+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-04-15T22:44:50+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-04-15T22:44:50+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-15T09:20:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A977 - SB - Gartarry rbt to Longannet rbt - Verge works short stops</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>southBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.06424</latitude>
+         <longitude>-3.70109</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985 (Start Longannet Rd Rbt to End Longannet Rd Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.098844</latitude>
+         <longitude>-3.718002</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A977</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A977 (Gartarry Rbt to Gartarry Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182991_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182991" version="1">
+    <situationRecordCreationReference>D_182991</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T14:48:05+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-04-02T12:40:45+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-04-02T12:40:45+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-15T09:30:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A876 - NB - Higgins Neuk Rbt - Kilbagie Rbt - Verge works</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>northBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.095955</latitude>
+         <longitude>-3.718339</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A977</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A977 (Kilbagie Rbt to Kilbagie Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.06271</latitude>
+         <longitude>-3.736728</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876 (Higgins Neuk Rbt to Higgins Neuk Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182992_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182992" version="1">
+    <situationRecordCreationReference>D_182992</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T14:48:05+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-04-02T12:40:45+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-04-02T12:40:45+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-15T09:30:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A876 - SB - Kilbagie to Higgins Neuk - Verge works</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>southBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.062807</latitude>
+         <longitude>-3.73744</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876 (Higgins Neuk Rbt to Higgins Neuk Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.096132</latitude>
+         <longitude>-3.718524</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A977</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A977 (Kilbagie Rbt to Kilbagie Rbt)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182993_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182993" version="1">
+    <situationRecordCreationReference>D_182993</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T14:48:05+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-04-02T12:40:45+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-04-02T12:40:45+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-15T09:30:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A876 - WB -Kincardine - Verge works</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.066499</latitude>
+         <longitude>-3.721558</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A985 (Sw End Of Kincardine Bridge to A985 Junction)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.068773</latitude>
+         <longitude>-3.717017</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876 (2 Lane Cway Merge to A977 Jct Kincardine Town Centre)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="D_182994_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="MaintenanceWorks" id="D_182994" version="1">
+    <situationRecordCreationReference>D_182994</situationRecordCreationReference>
+    <situationRecordCreationTime>2024-04-08T14:48:05+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-04-02T12:40:45+01:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-04-02T12:40:45+01:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2024-04-15T09:30:00+01:00</overallStartTime>
+      <overallEndTime>2028-03-31T23:59:00+01:00</overallEndTime>
+     </validityTimeSpecification>
+    </validity>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">A876 - EB - Kincardine - Verge works</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>eastBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.068754</latitude>
+         <longitude>-3.717048</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876 (2 Lane Cway Merge to A977 Jct Kincardine Town Centre)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.06656</latitude>
+         <longitude>-3.721641</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A876 (A985 Junction to 2 Lane Carriageway Merge)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <urgentRoadworks>false</urgentRoadworks>
+    <roadMaintenanceType>roadworks</roadMaintenanceType>
+   </situationRecord>
+  </situation>
+ 
+  
+ </payloadPublication>
+</d2LogicalModel>
+</soapenv:Body>
+</soapenv:Envelope>

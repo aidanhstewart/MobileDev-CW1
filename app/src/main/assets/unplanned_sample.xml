@@ -1,0 +1,1688 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				  xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+<soapenv:Body>
+<d2LogicalModel modelBaseVersion="2"
+                xmlns="http://datex2.eu/schema/2/2_0"
+				xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+				xsi:schemaLocation="http://datex2.eu/schema/2/2_0 http://datex2.eu/schema/2/2_3/DATEXIISchema_2_2_3.xsd">
+ <exchange>
+  <supplierIdentification>
+   <country>gb</country>
+   <nationalIdentifier>TrafficScotland</nationalIdentifier>
+  </supplierIdentification>
+ </exchange>
+ <payloadPublication xsi:type="SituationPublication" lang="eng">
+  <publicationTime>2026-11-25T00:06:17+00:00</publicationTime>
+  <publicationCreator>
+   <country>gb</country>
+   <nationalIdentifier>TrafficScotland</nationalIdentifier>
+  </publicationCreator>
+ 
+  <situation id="I_20261004_357_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261004_357" version="52">
+    <situationRecordCreationReference>I_20261004_357</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-10-04T20:34:57+01:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T10:39:50+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T10:39:50+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-10-04T20:34:08+01:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfOperationalLanes>0</numberOfOperationalLanes>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The A6091 is currently closed eastbound at Galafoot Bridge due to essential roadworks.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>eastBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.598543</latitude>
+         <longitude>-2.71775</longitude>
+        </pointCoordinates>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A6091</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">B6359</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">A6091 Melrose</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </to>
+       <from xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.604505</latitude>
+         <longitude>-2.78722</longitude>
+        </pointCoordinates>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A6091</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A7</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">A7 VMS B3 Sth of Gala</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_830_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_830" version="2">
+    <situationRecordCreationReference>I_20261124_830</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T19:34:26+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T19:36:03+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T19:36:03+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T19:34:23+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfOperationalLanes>0</numberOfOperationalLanes>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The A95 is closed to all traffic at Tormore, due to overnight roadworks. Road users are advised to follow the signed diversion or, if possible, wait for the next amnesty period.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>bothWays</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>57.402564</latitude>
+         <longitude>-3.357951</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A95</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A95 Bridge of Avon</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>57.370626</latitude>
+         <longitude>-3.481486</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A95</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">A95 Mains of Dalvey</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_836_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_836" version="2">
+    <situationRecordCreationReference>I_20261124_836</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T19:54:53+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T19:55:55+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T19:55:55+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T19:54:50+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfOperationalLanes>0</numberOfOperationalLanes>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The A876 Clackmannanshire Bridge northbound is closed due to essential planned roadworks.  Diversions are in place.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>northBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>56.09668</latitude>
+         <longitude>-3.717889</longitude>
+        </pointCoordinates>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A876</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A977</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">A977 / A876 (Kilbagie)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </to>
+       <from xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>56.062481</latitude>
+         <longitude>-3.737007</longitude>
+        </pointCoordinates>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A876</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A985</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">A876 and A985 (Higgins Neuk)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_843_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_843" version="2">
+    <situationRecordCreationReference>I_20261124_843</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T20:00:33+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T20:02:42+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T20:02:42+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T20:00:28+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfOperationalLanes>0</numberOfOperationalLanes>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The A78 northbound Newhouse Interchange Off Slip is closed to all traffic, due to overnight roadworks.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>northBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.593529</latitude>
+         <longitude>-4.64512</longitude>
+        </pointCoordinates>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A78</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">B7080</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A737</value>
+          </values> 
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName3</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">A78/B7080</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </to>
+       <from xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.569454</latitude>
+         <longitude>-4.633554</longitude>
+        </pointCoordinates>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A78</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A759</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">A78/A759</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_847_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_847" version="1">
+    <situationRecordCreationReference>I_20261124_847</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T20:12:28+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T20:12:28+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T20:12:28+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T20:12:15+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfOperationalLanes>0</numberOfOperationalLanes>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The A87 West of Glengarry Viewpoint is closed in both directions for essential planned roadworks.  Diversions are in place.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>bothWays</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>57.070201</latitude>
+         <longitude>-4.792537</longitude>
+        </pointCoordinates>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A87</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A82</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">A82 Invergarry</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </to>
+       <from xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>57.146015</latitude>
+         <longitude>-4.95845</longitude>
+        </pointCoordinates>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A87</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A887</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">A87/A887</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_848_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_848" version="1">
+    <situationRecordCreationReference>I_20261124_848</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T20:13:09+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T20:13:09+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T20:13:09+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T20:12:40+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfLanesRestricted>3</numberOfLanesRestricted>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The M8 is closed westbound after Junction 11 (Stepps Road), due to essential overnight roadworks. To facilitate these works the westbound on slips at Junction 11 and Junction 12 (Cumbernauld Road) are also closed.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.871873</latitude>
+         <longitude>-4.180227</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">J12</value>
+          </values> 
+         </descriptor>
+         <tpegJunctionPointDescriptorType>junctionName</tpegJunctionPointDescriptorType>
+        </name>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">M8 J12 Cumbernauld Rd (East)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </to>
+       <from xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.86914</latitude>
+         <longitude>-4.156801</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">J11</value>
+          </values> 
+         </descriptor>
+         <tpegJunctionPointDescriptorType>junctionName</tpegJunctionPointDescriptorType>
+        </name>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">M8 J11 Stepps Rd</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_855_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="AbnormalTraffic" id="I_20261124_855" version="9">
+    <situationRecordCreationReference>I_20261124_855</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T21:01:15+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T23:07:21+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T23:07:21+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T20:25:24+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfLanesRestricted>3</numberOfLanesRestricted>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">3 lanes restricted Westbound</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.86914</latitude>
+         <longitude>-4.156801</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">J11</value>
+          </values> 
+         </descriptor>
+         <tpegJunctionPointDescriptorType>junctionName</tpegJunctionPointDescriptorType>
+        </name>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">M8 J11 Stepps Rd</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.867975</latitude>
+         <longitude>-4.133449</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 Junction 10 (West)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <abnormalTrafficType>queuingTraffic</abnormalTrafficType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_878_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_878" version="2">
+    <situationRecordCreationReference>I_20261124_878</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T21:18:37+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T21:25:07+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T21:25:07+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T21:18:29+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfOperationalLanes>0</numberOfOperationalLanes>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The M90 Northbound Junction 9 Off Slip to Bridge Of Earn is currently closed due to planned overnight roadworks. A signed diversion is in place.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>northBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>56.341679</latitude>
+         <longitude>-3.393874</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">J9</value>
+          </values> 
+         </descriptor>
+         <tpegJunctionPointDescriptorType>junctionName</tpegJunctionPointDescriptorType>
+        </name>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M90</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">M90 J09 Muirmont</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>56.325632</latitude>
+         <longitude>-3.393855</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90 Balmanno Hill Bend (N)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_886_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_886" version="1">
+    <situationRecordCreationReference>I_20261124_886</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T21:45:07+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T21:45:07+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T21:45:07+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T21:45:05+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfLanesRestricted>2</numberOfLanesRestricted>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">M8 westbound Junction 7 (Eurocentral) on slip is closed for essential planned roadworks.  Diversions are in place.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>westBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.837525</latitude>
+         <longitude>-3.9926</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 Junction 7</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.836069</latitude>
+         <longitude>-3.986521</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M8 Junction 7 - Slip On (West)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_891_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_891" version="2">
+    <situationRecordCreationReference>I_20261124_891</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T22:06:51+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T22:08:04+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T22:08:04+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T22:06:33+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfLanesRestricted>2</numberOfLanesRestricted>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The M90 Northbound is currently closed at Junction 1A due to planned overnight roadworks. A signed diversion is in place.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>northBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.982421</latitude>
+         <longitude>-3.419258</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90 Queensferry (South)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.989415</latitude>
+         <longitude>-3.422144</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M90 Queensferry (North)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_908_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_908" version="2">
+    <situationRecordCreationReference>I_20261124_908</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T22:34:45+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T22:58:10+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T22:58:10+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T22:34:40+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfLanesRestricted>2</numberOfLanesRestricted>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The link road from the M74 northbound Junction 1 (Kingston) to the M77 southbound is closed, due to essential overnight works.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>southBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.850458</latitude>
+         <longitude>-4.290861</longitude>
+        </pointCoordinates>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M77</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M74</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">M74  Start of road W of J1 Kingston</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </to>
+       <from xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.848335</latitude>
+         <longitude>-4.298197</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">J1</value>
+          </values> 
+         </descriptor>
+         <tpegJunctionPointDescriptorType>junctionName</tpegJunctionPointDescriptorType>
+        </name>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M77</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M74</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values> 
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName3</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">M77 J01 Plantation (South)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_909_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_909" version="2">
+    <situationRecordCreationReference>I_20261124_909</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T22:35:31+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T22:35:36+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T22:35:36+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T22:35:21+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfLanesRestricted>2</numberOfLanesRestricted>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The M73 Southbound J2 Baillieston is closed for planned essential roadworks.  Diversions are in place.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>southBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.846841</latitude>
+         <longitude>-4.092371</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M73</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M73 Junction 2 (South)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.856782</latitude>
+         <longitude>-4.087537</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M73</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M73 Junction 2 (North)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_914_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_914" version="2">
+    <situationRecordCreationReference>I_20261124_914</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T22:38:45+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T22:51:17+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T22:51:17+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T22:38:40+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfLanesRestricted>2</numberOfLanesRestricted>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The link road from the M8 westbound Junction 22 (Plantation) to the M77 southbound is closed, due to essential overnight works.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>southBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.850336</latitude>
+         <longitude>-4.29357</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">J22</value>
+          </values> 
+         </descriptor>
+         <tpegJunctionPointDescriptorType>junctionName</tpegJunctionPointDescriptorType>
+        </name>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M77</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">M8 J22 Plantation (East)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </to>
+       <from xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.848335</latitude>
+         <longitude>-4.298197</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">J1</value>
+          </values> 
+         </descriptor>
+         <tpegJunctionPointDescriptorType>junctionName</tpegJunctionPointDescriptorType>
+        </name>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M77</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M74</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values> 
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName3</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">M77 J01 Plantation (South)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_916_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_916" version="1">
+    <situationRecordCreationReference>I_20261124_916</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T22:39:54+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T22:39:54+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T22:39:54+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T22:39:34+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfOperationalLanes>0</numberOfOperationalLanes>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The M73 Junction 2 Baillieston on-slip is closed for essential planned essential roadworks.  Diversions are in place.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>southBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.846841</latitude>
+         <longitude>-4.092371</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M73</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M73 Junction 2 (South)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </to>
+       <from xsi:type="TpegNonJunctionPoint">
+        <pointCoordinates>
+         <latitude>55.851821</latitude>
+         <longitude>-4.08914</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M73</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>linkName</tpegOtherPointDescriptorType>
+        </name>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">M73 Junction 2 - Slip On (South)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>nonLinkedPointName</tpegOtherPointDescriptorType>
+        </name>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261124_930_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="RoadOrCarriagewayOrLaneManagement" id="I_20261124_930" version="2">
+    <situationRecordCreationReference>I_20261124_930</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-24T23:35:09+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-24T23:35:59+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-24T23:35:59+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-24T23:34:54+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfLanesRestricted>2</numberOfLanesRestricted>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The M8 is closed eastbound between Junctions 18(Charing Cross) and 16(Craighall), due to overnight roadworks. To facilitate these works all east bound on slips between these junctions are also closed.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>eastBound</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.866017</latitude>
+         <longitude>-4.271415</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">J18</value>
+          </values> 
+         </descriptor>
+         <tpegJunctionPointDescriptorType>junctionName</tpegJunctionPointDescriptorType>
+        </name>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">M8 J18 Charing Cross</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </to>
+       <from xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>55.863112</latitude>
+         <longitude>-4.270558</longitude>
+        </pointCoordinates>
+        <name>
+         <descriptor>
+          <values>
+           <value lang="en">J19</value>
+          </values> 
+         </descriptor>
+         <tpegJunctionPointDescriptorType>junctionName</tpegJunctionPointDescriptorType>
+        </name>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">M8</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">M8 J19 Kingston Bridge (East)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <complianceOption>mandatory</complianceOption>
+    <roadOrCarriagewayOrLaneManagementType>roadClosed</roadOrCarriagewayOrLaneManagementType>
+   </situationRecord>
+  </situation>
+ 
+  <situation id="I_20261125_1_S" version="1">
+   <headerInformation>
+    <confidentiality>noRestriction</confidentiality>
+    <informationStatus>real</informationStatus>
+   </headerInformation>
+   <situationRecord xsi:type="Accident" id="I_20261125_1" version="2">
+    <situationRecordCreationReference>I_20261125_1</situationRecordCreationReference>
+    <situationRecordCreationTime>2026-11-25T00:03:21+00:00</situationRecordCreationTime>
+    <situationRecordVersionTime>2026-11-25T00:03:43+00:00</situationRecordVersionTime>
+    <situationRecordFirstSupplierVersionTime>2026-11-25T00:03:43+00:00</situationRecordFirstSupplierVersionTime>
+    <probabilityOfOccurrence>certain</probabilityOfOccurrence>
+    <source>
+     <sourceIdentification>TrafficScotland</sourceIdentification>
+     <sourceName>
+  	<values>
+  	 <value lang="en">TrafficScotland</value>
+  	</values>
+     </sourceName>
+     <sourceType>roadAuthorities</sourceType>
+    </source>
+    <validity>
+     <validityStatus>definedByValidityTimeSpec</validityStatus>
+     <validityTimeSpecification>
+      <overallStartTime>2026-11-25T00:02:37+00:00</overallStartTime>
+     </validityTimeSpecification>
+    </validity>
+    <impact>
+     <numberOfOperationalLanes>0</numberOfOperationalLanes>
+    </impact>
+    <generalPublicComment>
+     <comment>
+      <values>
+       <value lang="en">The A985 at Devilla Forest is restricted in both directions, due to a road traffic incident.</value>
+      </values>
+     </comment>
+    </generalPublicComment>
+    <groupOfLocations xsi:type="Linear">
+      <tpegLinearLocation>
+       <tpegDirection>bothWays</tpegDirection>
+       <tpegLinearLocationType>segment</tpegLinearLocationType>
+       <to xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>56.067077</latitude>
+         <longitude>-3.619064</longitude>
+        </pointCoordinates>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A985</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">B9037</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">A985 / B9037</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </to>
+       <from xsi:type="TpegJunction">
+        <pointCoordinates>
+         <latitude>56.064022</latitude>
+         <longitude>-3.699908</longitude>
+        </pointCoordinates>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A985</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName1</tpegIlcPointDescriptorType>
+        </ilc>
+        <ilc>
+         <descriptor>
+          <values>
+           <value lang="en">A977</value>
+          </values>
+         </descriptor>
+         <tpegIlcPointDescriptorType>tpegIlcName2</tpegIlcPointDescriptorType>
+        </ilc>
+        <otherName>
+         <descriptor>
+          <values>
+           <value lang="en">A977 / A985 (Kincardine - Eastern Link Road)</value>
+          </values>
+         </descriptor>
+         <tpegOtherPointDescriptorType>intersectionName</tpegOtherPointDescriptorType>
+        </otherName>
+       </from>
+      </tpegLinearLocation>
+    </groupOfLocations>
+    <accidentType>accident</accidentType>
+   </situationRecord>
+  </situation>
+ 
+ </payloadPublication>
+</d2LogicalModel>
+</soapenv:Body>
+</soapenv:Envelope>
