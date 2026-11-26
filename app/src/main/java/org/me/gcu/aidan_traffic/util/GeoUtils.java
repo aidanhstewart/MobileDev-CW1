@@ -11,6 +11,13 @@ public final class GeoUtils {
     public static final double DEFAULT_LAT = 55.8642;
     public static final double DEFAULT_LON = -4.2518;
 
+    /** Emulators often report a US default location — ignore those for distance filtering. */
+    public static boolean isPlausibleUkLocation(double lat, double lon) {
+        return Double.isFinite(lat) && Double.isFinite(lon)
+                && lat >= 49.0 && lat <= 61.5
+                && lon >= -9.0 && lon <= 2.5;
+    }
+
     public static double distanceKm(double lat1, double lon1, double lat2, double lon2) {
         final double earthRadiusKm = 6371.0;
         double dLat = Math.toRadians(lat2 - lat1);

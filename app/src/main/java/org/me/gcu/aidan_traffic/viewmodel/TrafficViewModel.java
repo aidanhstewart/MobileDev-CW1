@@ -14,6 +14,7 @@ import org.me.gcu.aidan_traffic.data.TrafficRepository;
 import org.me.gcu.aidan_traffic.model.Situation;
 import org.me.gcu.aidan_traffic.model.SituationCategory;
 import org.me.gcu.aidan_traffic.util.GeoUtils;
+import org.me.gcu.aidan_traffic.util.RoadMatchUtils;
 
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
@@ -275,7 +276,6 @@ public class TrafficViewModel extends AndroidViewModel {
             source = new ArrayList<>();
         }
         List<Situation> filtered = new ArrayList<>();
-        String q = roadQuery.toLowerCase(Locale.UK);
 
         for (Situation s : source) {
             if (filterMode == FilterMode.INCIDENTS && s.getCategory() != SituationCategory.INCIDENT) {
@@ -284,21 +284,16 @@ public class TrafficViewModel extends AndroidViewModel {
             if (filterMode == FilterMode.ROADWORKS && s.getCategory() != SituationCategory.ROADWORKS) {
                 continue;
             }
-            if (!q.isEmpty()) {
-                String haystack = ((s.getRoadName() == null ? "" : s.getRoadName()) + " "
-                        + (s.getDescription() == null ? "" : s.getDescription()) + " "
-                        + (s.getFromLabel() == null ? "" : s.getFromLabel()) + " "
-                        + (s.getToLabel() == null ? "" : s.getToLabel())).toLowerCase(Locale.UK);
-                if (!haystack.contains(q)) {
-                    continue;
-                }
+            if (!RoadMatchUtils.matches(s, roadQuery)) {
+                continue;
             }
             if (maxDistanceKm != null) {
                 if (!s.hasLocation()) {
                     continue;
                 }
                 double dist = GeoUtils.distanceKm(refLat, refLon, s.getCentreLat(), s.getCentreLon());
-                if (dist > maxDistanceKm) {
+                // NaN comparisons are always false in Java — reject invalid coords explicitly.
+                if (!Double.isFinite(dist) || dist > maxDistanceKm) {
                     continue;
                 }
             }

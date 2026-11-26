@@ -201,8 +201,12 @@ public class MainActivity extends AppCompatActivity {
             return;
         }
         fusedLocationClient.getLastLocation().addOnSuccessListener(location -> {
-            if (location != null) {
+            if (location != null
+                    && GeoUtils.isPlausibleUkLocation(location.getLatitude(), location.getLongitude())) {
                 viewModel.setReferenceLocation(location.getLatitude(), location.getLongitude());
+            } else {
+                // Keep Glasgow default (common on emulators with a US/null last location).
+                viewModel.setReferenceLocation(GeoUtils.DEFAULT_LAT, GeoUtils.DEFAULT_LON);
             }
         }).addOnFailureListener(e ->
                 viewModel.setReferenceLocation(GeoUtils.DEFAULT_LAT, GeoUtils.DEFAULT_LON));

@@ -186,24 +186,32 @@ public class Situation implements Serializable {
     }
 
     public boolean hasLocation() {
-        return !Double.isNaN(fromLat) || !Double.isNaN(toLat);
+        return hasFromPoint() || hasToPoint();
+    }
+
+    private boolean hasFromPoint() {
+        return Double.isFinite(fromLat) && Double.isFinite(fromLon);
+    }
+
+    private boolean hasToPoint() {
+        return Double.isFinite(toLat) && Double.isFinite(toLon);
     }
 
     public double getCentreLat() {
-        if (!Double.isNaN(fromLat) && !Double.isNaN(toLat)) {
+        if (hasFromPoint() && hasToPoint()) {
             return (fromLat + toLat) / 2.0;
         }
-        if (!Double.isNaN(fromLat)) {
+        if (hasFromPoint()) {
             return fromLat;
         }
         return toLat;
     }
 
     public double getCentreLon() {
-        if (!Double.isNaN(fromLon) && !Double.isNaN(toLon)) {
+        if (hasFromPoint() && hasToPoint()) {
             return (fromLon + toLon) / 2.0;
         }
-        if (!Double.isNaN(fromLon)) {
+        if (hasFromPoint()) {
             return fromLon;
         }
         return toLon;
